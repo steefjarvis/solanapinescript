@@ -1,0 +1,48 @@
+# Env
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+out/
+.turbo/
+*.log
+.pnpm-store/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Data
+data/
+*.sqlite
+*.db
+postgres-data/
+redis-data/
+
+# Secrets
+*.pem
+*.key
+
+# Claude Code local (per-project settings, not shared)
+.claude/
+
+# Scratch
+hello.md
