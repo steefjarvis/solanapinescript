@@ -1,0 +1,1 @@
+MIGRATIONS: dict[int, object] = {}
